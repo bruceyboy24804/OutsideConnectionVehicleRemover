@@ -1,4 +1,4 @@
-﻿using Colossal.Logging;
+using Colossal.Logging;
 using Game;
 using Game.Modding;
 using Game.SceneFlow;
@@ -26,7 +26,7 @@ namespace OutsideConnectionVehicleRemover
 
 
             AssetDatabase.global.LoadSettings(nameof(OutsideConnectionVehicleRemover), m_Setting, new Setting(this));
-            updateSystem.UpdateAt<RemoverSystem>(SystemUpdatePhase.GameSimulation);
+            updateSystem.UpdateAt<RemoveComponentSystem>(SystemUpdatePhase.GameSimulation);
         }
 
         public void OnDispose()
