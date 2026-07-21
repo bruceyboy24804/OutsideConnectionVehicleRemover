@@ -97,7 +97,7 @@ namespace OutsideConnectionVehicleRemover
         { m_Setting.GetOptionLabelLocaleID(nameof(Setting.EnableRemoveTaxi)), "Outside Connection taxis" },
         {
             m_Setting.GetOptionDescLocaleID(nameof(Setting.EnableRemoveTaxi)),
-            "When enabled, removes the component which spawns taxis from outside connections."
+            "When enabled, prevents taxis from spawning at outside connections without affecting other transport types."
         },
         { m_Setting.GetOptionLabelLocaleID(nameof(Setting.DeleteAll)), "Delete all" },
         { m_Setting.GetOptionDescLocaleID(nameof(Setting.DeleteAll)), "Delete all taxis coming from outside the city." },
